@@ -1,0 +1,5 @@
+{
+  "name": "Smart University Scheduler",
+  "description": "An intelligent scheduling system for university academic staff to automatically arrange teaching schedules based on complex constraints.",
+  "requestFramePermissions": []
+}
